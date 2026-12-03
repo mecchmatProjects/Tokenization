@@ -1,12 +1,18 @@
-target/
-output/
-
-# IDE
-.idea/
-*.iml
+# Visual Studio Code settings
 .vscode/
-.classpath
-.project
-.settings/
 
-.DS_Store
+# C++ Build artifacts (MSVC)
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.manifest
+
+# Temporary & build folders
+build/
+bin/
+out/
+export_output/
+temp_corpus/
+/.vs
